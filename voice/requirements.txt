@@ -1,6 +1,6 @@
-fastapi==0.142.2
-uvicorn==0.54.0
-python-multipart==0.0.32
+fastapi==0.165.2
+uvicorn==0.55.0
+python-multipart==0.0.34
 faster-whisper==1.2.1
-piper-tts==1.8.0
-av==18.1.0  # faster-whisper 1.2.1 passes metadata_errors to av.open(); PyAV 19 removed it (2026-10-08)
+piper-tts==1.9.0
+av==18.1.1  # faster-whisper 1.2.1 passes metadata_errors to av.open(); PyAV 19 removed it (2026-10-08)
